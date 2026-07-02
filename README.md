@@ -46,14 +46,14 @@ My core focus areas include:
 ### 1. Autonomous AI Marketing and Branding Agency
 An autonomous multi-agent AI system that automates the end-to-end marketing, branding, and graphic design workflow.
 - **Stack:** Python, Streamlit, Ollama, ComfyUI API
-- **[🔗 View on GitHub](https://github.com/PragatiNigam29/YOUR_REPO_NAME)**
+- **[🔗 View on GitHub](https://github.com/PragatiNigam29/Autonomous-ai-marketing-agenc)**
 
 ---
 
 ### 2. Fake Chat Screenshot Detector
 An AI-powered web application that analyzes screenshots and detects possible manipulation using ELA.
 - **Stack:** Python, Django, OpenCV
-- **[🔗 View on GitHub](https://github.com/PragatiNigam29/YOUR_REPO_NAME)**
+- **[🔗 View on GitHub](https://github.com/PragatiNigam29/fake-chat-detector)**
 
 
 ## 📬 Connect
